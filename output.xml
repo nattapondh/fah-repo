@@ -1,0 +1,305 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 5.0.1 (Python 3.11.8 on win32)" generated="20260706 23:41:46.590" rpa="false" schemaversion="3">
+<suite id="s1" name="04-Calculate-Total-Cost" source="C:\Users\localuser\AppData\Local\agy\bin\assignment-silakob-ui\testsuite\04-calculate-total-cost.robot">
+<kw name="Open Browser" library="Browser" type="SETUP">
+<arg>${URL}</arg>
+<arg>chromium</arg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Opens a new browser instance. Use this keyword for quick experiments or debugging sessions.</doc>
+<msg timestamp="20260706 23:41:47.308" level="WARN">Open Browser is for quick experimentation and debugging only. Use New Page for production.</msg>
+<msg timestamp="20260706 23:41:47.309" level="INFO">{"browser": "chromium", "headless": false, "chromiumSandbox": false, "devtools": false, "handleSIGHUP": true, "handleSIGINT": true, "handleSIGTERM": true, "slowMo": 0.0, "timeout": 30000.0, "tracesDir": "C:\\Users\\localuser\\AppData\\Local\\agy\\bin\\assignment-silakob-ui\\browser\\traces\\temp\\74ce54f7-aafa-4574-b02f-f37b4f1929ce"}</msg>
+<msg timestamp="20260706 23:41:47.430" level="INFO">Starting Browser process C:\Users\localuser\AppData\Local\Programs\Python\Python311\Lib\site-packages\Browser\wrapper\index.js using port 65110</msg>
+<msg timestamp="20260706 23:41:47.430" level="INFO">Node startup parameters: ['node', 'C:\\Users\\localuser\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\Browser\\wrapper\\index.js', '65110']</msg>
+<msg timestamp="20260706 23:41:56.904" level="INFO">Successfully created browser with options: {"browser":"chromium","headless":false,"chromiumSandbox":false,"devtools":false,"handleSIGHUP":true,"handleSIGINT":true,"handleSIGTERM":true,"slowMo":0,"timeout":30000,"tracesDir":"C:\\Users\\localuser\\AppData\\Local\\agy\\bin\\assignment-silakob-ui\\browser\\traces\\temp\\74ce54f7-aafa-4574-b02f-f37b4f1929ce"}</msg>
+<msg timestamp="20260706 23:41:56.906" level="INFO">{
+  "acceptDownloads": true,
+  "bypassCSP": true,
+  "forcedColors": "none",
+  "ignoreHTTPSErrors": false,
+  "javaScriptEnabled": true,
+  "offline": false,
+  "reducedMotion": "no-preference",
+  "serviceWorkers": "allow",
+  "viewport": {
+    "width": 1280,
+    "height": 720
+  }
+}</msg>
+<msg timestamp="20260706 23:41:56.962" level="INFO">Successfully created context. </msg>
+<msg timestamp="20260706 23:41:56.962" level="INFO">{'acceptDownloads': True, 'bypassCSP': True, 'forcedColors': 'none', 'ignoreHTTPSErrors': False, 'javaScriptEnabled': True, 'offline': False, 'reducedMotion': 'no-preference', 'serviceWorkers': 'allow', 'viewport': {'width': 1280, 'height': 720}}</msg>
+<msg timestamp="20260706 23:42:01.817" level="INFO">Successfully initialized new page object and opened url: https://qa-practice.razvanvancea.ro/auth_ecommerce.html</msg>
+<status status="PASS" starttime="20260706 23:41:47.306" endtime="20260706 23:42:01.821"/>
+</kw>
+<test id="s1-t1" name="Login with invalid credentials" line="11">
+<kw name="Wait For Elements State" library="Browser">
+<arg>${LOGIN_HEADER}</arg>
+<arg>visible</arg>
+<arg>10s</arg>
+<tag>PageContent</tag>
+<tag>Wait</tag>
+<doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
+<msg timestamp="20260706 23:42:02.019" level="INFO">Waited for Element with selector //div[@id='loginSection'] at state visible</msg>
+<status status="PASS" starttime="20260706 23:42:01.927" endtime="20260706 23:42:02.019"/>
+</kw>
+<kw name="Fill Text" library="Browser">
+<arg>${EMAIL}</arg>
+<arg>admin@admin.com</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
+<msg timestamp="20260706 23:42:02.023" level="INFO">Fills the text 'admin@admin.com' in the given field.</msg>
+<status status="PASS" starttime="20260706 23:42:02.020" endtime="20260706 23:42:02.143"/>
+</kw>
+<kw name="Fill Text" library="Browser">
+<arg>${PASSWORD}</arg>
+<arg>admin123</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
+<msg timestamp="20260706 23:42:02.149" level="INFO">Fills the text 'admin123' in the given field.</msg>
+<status status="PASS" starttime="20260706 23:42:02.147" endtime="20260706 23:42:02.195"/>
+</kw>
+<kw name="Click" library="Browser">
+<arg>${LOGIN_BUTTON}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<msg timestamp="20260706 23:42:02.199" level="INFO">Clicks the element '//button[@id='submitLoginBtn']'.</msg>
+<status status="PASS" starttime="20260706 23:42:02.195" endtime="20260706 23:42:02.382"/>
+</kw>
+<status status="PASS" starttime="20260706 23:42:01.825" endtime="20260706 23:42:02.386"/>
+</test>
+<test id="s1-t2" name="Add item to cart" line="17">
+<kw name="Wait For Elements State" library="Browser">
+<arg>${DIOR_ADD}</arg>
+<arg>visible</arg>
+<tag>PageContent</tag>
+<tag>Wait</tag>
+<doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
+<msg timestamp="20260706 23:42:02.458" level="INFO">Waited for Element with selector //div[@class='shop-item'][.//span[text()="Dior J'adore"]]//button at state visible</msg>
+<status status="PASS" starttime="20260706 23:42:02.432" endtime="20260706 23:42:02.460"/>
+</kw>
+<kw name="Click" library="Browser">
+<arg>${DIOR_ADD}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<msg timestamp="20260706 23:42:02.462" level="INFO">Clicks the element '//div[@class='shop-item'][.//span[text()="Dior J'adore"]]//button'.</msg>
+<status status="PASS" starttime="20260706 23:42:02.462" endtime="20260706 23:42:02.615"/>
+</kw>
+<kw name="Click" library="Browser">
+<arg>${GUCCI_ADD}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<msg timestamp="20260706 23:42:02.620" level="INFO">Clicks the element '//div[@class='shop-item'][.//span[text()="Gucci Bloom Eau de"]]//button'.</msg>
+<status status="PASS" starttime="20260706 23:42:02.618" endtime="20260706 23:42:02.774"/>
+</kw>
+<kw name="Fill Text" library="Browser">
+<arg>${DIOR_QUANTITY}</arg>
+<arg>2</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
+<msg timestamp="20260706 23:42:02.776" level="INFO">Fills the text '2' in the given field.</msg>
+<status status="PASS" starttime="20260706 23:42:02.775" endtime="20260706 23:42:02.830"/>
+</kw>
+<kw name="Fill Text" library="Browser">
+<arg>${GUCCI_QUANTITY}</arg>
+<arg>3</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
+<msg timestamp="20260706 23:42:02.834" level="INFO">Fills the text '3' in the given field.</msg>
+<status status="PASS" starttime="20260706 23:42:02.832" endtime="20260706 23:42:02.881"/>
+</kw>
+<kw name="Click" library="Browser">
+<arg>${TOTAL_COST}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<msg timestamp="20260706 23:42:02.885" level="INFO">Clicks the element '//*[contains(text(),"Total")]/following::*[1]'.</msg>
+<status status="PASS" starttime="20260706 23:42:02.883" endtime="20260706 23:42:03.003"/>
+</kw>
+<status status="PASS" starttime="20260706 23:42:02.418" endtime="20260706 23:42:03.003"/>
+</test>
+<test id="s1-t3" name="Verify Cart Total" line="25">
+<kw name="Calculate Cart Total" library="keyword">
+<var>${calculated_total}</var>
+<arg>@{PRODUCTS}</arg>
+<kw name="Set Variable" library="BuiltIn">
+<var>${total}</var>
+<arg>${0}</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<msg timestamp="20260706 23:42:03.053" level="INFO">${total} = 0</msg>
+<status status="PASS" starttime="20260706 23:42:03.051" endtime="20260706 23:42:03.053"/>
+</kw>
+<for flavor="IN">
+<var>${product}</var>
+<value>@{products}</value>
+<iter>
+<var name="${product}">Dior J'adore</var>
+<kw name="Get Text" library="Browser">
+<var>${price_text}</var>
+<arg>xpath=//*[text()="${product}"]/following::span[@class='cart-price cart-column'][1]</arg>
+<tag>Assertion</tag>
+<tag>Getter</tag>
+<tag>PageContent</tag>
+<doc>Returns text attribute of the element found by ``selector``.</doc>
+<msg timestamp="20260706 23:42:03.146" level="INFO">Text: '$89.99'</msg>
+<msg timestamp="20260706 23:42:03.146" level="INFO">${price_text} = $89.99</msg>
+<status status="PASS" starttime="20260706 23:42:03.061" endtime="20260706 23:42:03.146"/>
+</kw>
+<kw name="Remove String" library="String">
+<var>${price}</var>
+<arg>${price_text}</arg>
+<arg>$</arg>
+<doc>Removes all ``removables`` from the given ``string``.</doc>
+<msg timestamp="20260706 23:42:03.148" level="INFO">${price} = 89.99</msg>
+<status status="PASS" starttime="20260706 23:42:03.146" endtime="20260706 23:42:03.148"/>
+</kw>
+<kw name="Get Property" library="Browser">
+<var>${qty}</var>
+<arg>xpath=//*[text()="${product}"]/following::input[@class='cart-quantity-input'][1]</arg>
+<arg>value</arg>
+<tag>Assertion</tag>
+<tag>Getter</tag>
+<tag>PageContent</tag>
+<doc>Returns the ``property`` of the element found by ``selector``.</doc>
+<msg timestamp="20260706 23:42:03.201" level="INFO">Property: '2'</msg>
+<msg timestamp="20260706 23:42:03.201" level="INFO">${qty} = 2</msg>
+<status status="PASS" starttime="20260706 23:42:03.148" endtime="20260706 23:42:03.201"/>
+</kw>
+<kw name="Evaluate" library="BuiltIn">
+<var>${subtotal}</var>
+<arg>float(${price}) * int(${qty})</arg>
+<doc>Evaluates the given expression in Python and returns the result.</doc>
+<msg timestamp="20260706 23:42:03.203" level="INFO">${subtotal} = 179.98</msg>
+<status status="PASS" starttime="20260706 23:42:03.201" endtime="20260706 23:42:03.203"/>
+</kw>
+<kw name="Log" library="BuiltIn">
+<arg>${product}: ${price} x ${qty} = ${subtotal}</arg>
+<doc>Logs the given message with the given level.</doc>
+<msg timestamp="20260706 23:42:03.205" level="INFO">Dior J'adore: 89.99 x 2 = 179.98</msg>
+<status status="PASS" starttime="20260706 23:42:03.205" endtime="20260706 23:42:03.205"/>
+</kw>
+<kw name="Evaluate" library="BuiltIn">
+<var>${total}</var>
+<arg>${total} + ${subtotal}</arg>
+<doc>Evaluates the given expression in Python and returns the result.</doc>
+<msg timestamp="20260706 23:42:03.208" level="INFO">${total} = 179.98</msg>
+<status status="PASS" starttime="20260706 23:42:03.207" endtime="20260706 23:42:03.208"/>
+</kw>
+<status status="PASS" starttime="20260706 23:42:03.061" endtime="20260706 23:42:03.208"/>
+</iter>
+<iter>
+<var name="${product}">Gucci Bloom Eau de</var>
+<kw name="Get Text" library="Browser">
+<var>${price_text}</var>
+<arg>xpath=//*[text()="${product}"]/following::span[@class='cart-price cart-column'][1]</arg>
+<tag>Assertion</tag>
+<tag>Getter</tag>
+<tag>PageContent</tag>
+<doc>Returns text attribute of the element found by ``selector``.</doc>
+<msg timestamp="20260706 23:42:03.231" level="INFO">Text: '$79.99'</msg>
+<msg timestamp="20260706 23:42:03.231" level="INFO">${price_text} = $79.99</msg>
+<status status="PASS" starttime="20260706 23:42:03.209" endtime="20260706 23:42:03.231"/>
+</kw>
+<kw name="Remove String" library="String">
+<var>${price}</var>
+<arg>${price_text}</arg>
+<arg>$</arg>
+<doc>Removes all ``removables`` from the given ``string``.</doc>
+<msg timestamp="20260706 23:42:03.231" level="INFO">${price} = 79.99</msg>
+<status status="PASS" starttime="20260706 23:42:03.231" endtime="20260706 23:42:03.231"/>
+</kw>
+<kw name="Get Property" library="Browser">
+<var>${qty}</var>
+<arg>xpath=//*[text()="${product}"]/following::input[@class='cart-quantity-input'][1]</arg>
+<arg>value</arg>
+<tag>Assertion</tag>
+<tag>Getter</tag>
+<tag>PageContent</tag>
+<doc>Returns the ``property`` of the element found by ``selector``.</doc>
+<msg timestamp="20260706 23:42:03.278" level="INFO">Property: '3'</msg>
+<msg timestamp="20260706 23:42:03.280" level="INFO">${qty} = 3</msg>
+<status status="PASS" starttime="20260706 23:42:03.234" endtime="20260706 23:42:03.280"/>
+</kw>
+<kw name="Evaluate" library="BuiltIn">
+<var>${subtotal}</var>
+<arg>float(${price}) * int(${qty})</arg>
+<doc>Evaluates the given expression in Python and returns the result.</doc>
+<msg timestamp="20260706 23:42:03.280" level="INFO">${subtotal} = 239.96999999999997</msg>
+<status status="PASS" starttime="20260706 23:42:03.280" endtime="20260706 23:42:03.280"/>
+</kw>
+<kw name="Log" library="BuiltIn">
+<arg>${product}: ${price} x ${qty} = ${subtotal}</arg>
+<doc>Logs the given message with the given level.</doc>
+<msg timestamp="20260706 23:42:03.283" level="INFO">Gucci Bloom Eau de: 79.99 x 3 = 239.96999999999997</msg>
+<status status="PASS" starttime="20260706 23:42:03.280" endtime="20260706 23:42:03.283"/>
+</kw>
+<kw name="Evaluate" library="BuiltIn">
+<var>${total}</var>
+<arg>${total} + ${subtotal}</arg>
+<doc>Evaluates the given expression in Python and returns the result.</doc>
+<msg timestamp="20260706 23:42:03.284" level="INFO">${total} = 419.94999999999993</msg>
+<status status="PASS" starttime="20260706 23:42:03.283" endtime="20260706 23:42:03.284"/>
+</kw>
+<status status="PASS" starttime="20260706 23:42:03.208" endtime="20260706 23:42:03.284"/>
+</iter>
+<status status="PASS" starttime="20260706 23:42:03.059" endtime="20260706 23:42:03.284"/>
+</for>
+<return>
+<value>${total}</value>
+<status status="PASS" starttime="20260706 23:42:03.284" endtime="20260706 23:42:03.284"/>
+</return>
+<msg timestamp="20260706 23:42:03.284" level="INFO">${calculated_total} = 419.94999999999993</msg>
+<status status="PASS" starttime="20260706 23:42:03.046" endtime="20260706 23:42:03.284"/>
+</kw>
+<kw name="Get Text" library="Browser">
+<var>${displayed_total}</var>
+<arg>xpath=//span[@class='cart-total-price']</arg>
+<tag>Assertion</tag>
+<tag>Getter</tag>
+<tag>PageContent</tag>
+<doc>Returns text attribute of the element found by ``selector``.</doc>
+<msg timestamp="20260706 23:42:03.339" level="INFO">Text: '$419.95'</msg>
+<msg timestamp="20260706 23:42:03.339" level="INFO">${displayed_total} = $419.95</msg>
+<status status="PASS" starttime="20260706 23:42:03.288" endtime="20260706 23:42:03.339"/>
+</kw>
+<kw name="Remove String" library="String">
+<var>${displayed_total}</var>
+<arg>${displayed_total}</arg>
+<arg>$</arg>
+<doc>Removes all ``removables`` from the given ``string``.</doc>
+<msg timestamp="20260706 23:42:03.342" level="INFO">${displayed_total} = 419.95</msg>
+<status status="PASS" starttime="20260706 23:42:03.342" endtime="20260706 23:42:03.342"/>
+</kw>
+<kw name="Should Be Equal As Numbers" library="BuiltIn">
+<arg>${calculated_total}</arg>
+<arg>${displayed_total}</arg>
+<doc>Fails if objects are unequal after converting them to real numbers.</doc>
+<msg timestamp="20260706 23:42:03.342" level="INFO">Argument types are:
+&lt;class 'float'&gt;
+&lt;class 'str'&gt;</msg>
+<status status="PASS" starttime="20260706 23:42:03.342" endtime="20260706 23:42:03.342"/>
+</kw>
+<status status="PASS" starttime="20260706 23:42:03.029" endtime="20260706 23:42:03.342"/>
+</test>
+<status status="PASS" starttime="20260706 23:41:46.614" endtime="20260706 23:42:03.361"/>
+</suite>
+<statistics>
+<total>
+<stat pass="3" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat pass="3" fail="0" skip="0" id="s1" name="04-Calculate-Total-Cost">04-Calculate-Total-Cost</stat>
+</suite>
+</statistics>
+<errors>
+<msg timestamp="20260706 23:41:47.308" level="WARN">Open Browser is for quick experimentation and debugging only. Use New Page for production.</msg>
+</errors>
+</robot>

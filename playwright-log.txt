@@ -1,0 +1,96 @@
+{"level":30,"time":"2026-07-06T16:41:50.274Z","pid":6236,"hostname":"DESKTOP-KVEQSF2","msg":"Listening on 65110"}
+(node:6236) DeprecationWarning: Calling start() is no longer necessary. It can be safely omitted.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+{"level":30,"time":"2026-07-06T16:41:51.078Z","pid":6236,"hostname":"DESKTOP-KVEQSF2","msg":"Start of node method newBrowser"}
+{"level":30,"time":"2026-07-06T16:41:56.898Z","pid":6236,"hostname":"DESKTOP-KVEQSF2","msg":"Adding browser to stack: chromium, version: 131.0.6778.33"}
+{"level":30,"time":"2026-07-06T16:41:56.900Z","pid":6236,"hostname":"DESKTOP-KVEQSF2","msg":"End of node method newBrowser"}
+{"level":30,"time":"2026-07-06T16:41:56.899Z","pid":6236,"hostname":"DESKTOP-KVEQSF2","msg":"Adding 0 contexts to browser"}
+{"level":30,"time":"2026-07-06T16:41:56.909Z","pid":6236,"hostname":"DESKTOP-KVEQSF2","msg":"Start of node method newContext"}
+{"level":30,"time":"2026-07-06T16:41:56.909Z","pid":6236,"hostname":"DESKTOP-KVEQSF2","msg":"Creating new context with options: {\"acceptDownloads\":true,\"bypassCSP\":true,\"forcedColors\":\"none\",\"ignoreHTTPSErrors\":false,\"javaScriptEnabled\":true,\"offline\":false,\"reducedMotion\":\"no-preference\",\"serviceWorkers\":\"allow\",\"viewport\":{\"width\":1280,\"height\":720}}"}
+{"level":30,"time":"2026-07-06T16:41:56.910Z","pid":6236,"hostname":"DESKTOP-KVEQSF2","msg":"currentBrowser: [object Object]"}
+{"level":30,"time":"2026-07-06T16:41:56.910Z","pid":6236,"hostname":"DESKTOP-KVEQSF2","msg":"Trace file: "}
+{"level":30,"time":"2026-07-06T16:41:56.953Z","pid":6236,"hostname":"DESKTOP-KVEQSF2","msg":"Changed active context"}
+{"level":30,"time":"2026-07-06T16:41:56.953Z","pid":6236,"hostname":"DESKTOP-KVEQSF2","msg":"End of node method newContext"}
+{"level":30,"time":"2026-07-06T16:41:56.965Z","pid":6236,"hostname":"DESKTOP-KVEQSF2","msg":"Start of node method newPage"}
+{"level":30,"time":"2026-07-06T16:41:56.966Z","pid":6236,"hostname":"DESKTOP-KVEQSF2","msg":"currentBrowser: [object Object]"}
+{"level":30,"time":"2026-07-06T16:41:59.276Z","pid":6236,"hostname":"DESKTOP-KVEQSF2","msg":"Video path: undefined"}
+{"level":30,"time":"2026-07-06T16:41:59.277Z","pid":6236,"hostname":"DESKTOP-KVEQSF2","msg":"Changed active page"}
+{"level":30,"time":"2026-07-06T16:42:01.815Z","pid":6236,"hostname":"DESKTOP-KVEQSF2","msg":"End of node method newPage"}
+{"level":30,"time":"2026-07-06T16:42:01.833Z","pid":6236,"hostname":"DESKTOP-KVEQSF2","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2026-07-06T16:42:01.920Z","pid":6236,"hostname":"DESKTOP-KVEQSF2","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2026-07-06T16:42:01.936Z","pid":6236,"hostname":"DESKTOP-KVEQSF2","msg":"Start of node method waitForElementState"}
+{"level":30,"time":"2026-07-06T16:42:01.937Z","pid":6236,"hostname":"DESKTOP-KVEQSF2","msg":"Strict mode is enabled, find Locator with //div[@id='loginSection'] in page."}
+{"level":30,"time":"2026-07-06T16:42:02.013Z","pid":6236,"hostname":"DESKTOP-KVEQSF2","msg":"End of node method waitForElementState"}
+{"level":30,"time":"2026-07-06T16:42:02.027Z","pid":6236,"hostname":"DESKTOP-KVEQSF2","msg":"Start of node method fillText"}
+{"level":30,"time":"2026-07-06T16:42:02.028Z","pid":6236,"hostname":"DESKTOP-KVEQSF2","msg":"Strict mode is enabled, find Locator with //input[@id='email'] in page."}
+{"level":30,"time":"2026-07-06T16:42:02.141Z","pid":6236,"hostname":"DESKTOP-KVEQSF2","msg":"End of node method fillText"}
+{"level":30,"time":"2026-07-06T16:42:02.151Z","pid":6236,"hostname":"DESKTOP-KVEQSF2","msg":"Start of node method fillText"}
+{"level":30,"time":"2026-07-06T16:42:02.152Z","pid":6236,"hostname":"DESKTOP-KVEQSF2","msg":"Strict mode is enabled, find Locator with //input[@id='password'] in page."}
+{"level":30,"time":"2026-07-06T16:42:02.190Z","pid":6236,"hostname":"DESKTOP-KVEQSF2","msg":"End of node method fillText"}
+{"level":30,"time":"2026-07-06T16:42:02.207Z","pid":6236,"hostname":"DESKTOP-KVEQSF2","msg":"Start of node method click"}
+{"level":30,"time":"2026-07-06T16:42:02.208Z","pid":6236,"hostname":"DESKTOP-KVEQSF2","msg":"Strict mode is enabled, find Locator with //button[@id='submitLoginBtn'] in page."}
+{"level":30,"time":"2026-07-06T16:42:02.377Z","pid":6236,"hostname":"DESKTOP-KVEQSF2","msg":"End of node method click"}
+{"level":30,"time":"2026-07-06T16:42:02.400Z","pid":6236,"hostname":"DESKTOP-KVEQSF2","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2026-07-06T16:42:02.410Z","pid":6236,"hostname":"DESKTOP-KVEQSF2","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2026-07-06T16:42:02.422Z","pid":6236,"hostname":"DESKTOP-KVEQSF2","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2026-07-06T16:42:02.429Z","pid":6236,"hostname":"DESKTOP-KVEQSF2","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2026-07-06T16:42:02.438Z","pid":6236,"hostname":"DESKTOP-KVEQSF2","msg":"Start of node method waitForElementState"}
+{"level":30,"time":"2026-07-06T16:42:02.438Z","pid":6236,"hostname":"DESKTOP-KVEQSF2","msg":"Strict mode is enabled, find Locator with //div[@class='shop-item'][.//span[text()=\"Dior J'adore\"]]//button in page."}
+{"level":30,"time":"2026-07-06T16:42:02.454Z","pid":6236,"hostname":"DESKTOP-KVEQSF2","msg":"End of node method waitForElementState"}
+{"level":30,"time":"2026-07-06T16:42:02.468Z","pid":6236,"hostname":"DESKTOP-KVEQSF2","msg":"Start of node method click"}
+{"level":30,"time":"2026-07-06T16:42:02.469Z","pid":6236,"hostname":"DESKTOP-KVEQSF2","msg":"Strict mode is enabled, find Locator with //div[@class='shop-item'][.//span[text()=\"Dior J'adore\"]]//button in page."}
+{"level":30,"time":"2026-07-06T16:42:02.611Z","pid":6236,"hostname":"DESKTOP-KVEQSF2","msg":"End of node method click"}
+{"level":30,"time":"2026-07-06T16:42:02.626Z","pid":6236,"hostname":"DESKTOP-KVEQSF2","msg":"Start of node method click"}
+{"level":30,"time":"2026-07-06T16:42:02.626Z","pid":6236,"hostname":"DESKTOP-KVEQSF2","msg":"Strict mode is enabled, find Locator with //div[@class='shop-item'][.//span[text()=\"Gucci Bloom Eau de\"]]//button in page."}
+{"level":30,"time":"2026-07-06T16:42:02.771Z","pid":6236,"hostname":"DESKTOP-KVEQSF2","msg":"End of node method click"}
+{"level":30,"time":"2026-07-06T16:42:02.778Z","pid":6236,"hostname":"DESKTOP-KVEQSF2","msg":"Start of node method fillText"}
+{"level":30,"time":"2026-07-06T16:42:02.778Z","pid":6236,"hostname":"DESKTOP-KVEQSF2","msg":"Strict mode is enabled, find Locator with //*[text()=\"Dior J'adore\"]/following::input[@class='cart-quantity-input'][1] in page."}
+{"level":30,"time":"2026-07-06T16:42:02.825Z","pid":6236,"hostname":"DESKTOP-KVEQSF2","msg":"End of node method fillText"}
+{"level":30,"time":"2026-07-06T16:42:02.840Z","pid":6236,"hostname":"DESKTOP-KVEQSF2","msg":"Start of node method fillText"}
+{"level":30,"time":"2026-07-06T16:42:02.840Z","pid":6236,"hostname":"DESKTOP-KVEQSF2","msg":"Strict mode is enabled, find Locator with //*[text()=\"Gucci Bloom Eau de\"]/following::input[@class='cart-quantity-input'][1] in page."}
+{"level":30,"time":"2026-07-06T16:42:02.877Z","pid":6236,"hostname":"DESKTOP-KVEQSF2","msg":"End of node method fillText"}
+{"level":30,"time":"2026-07-06T16:42:02.888Z","pid":6236,"hostname":"DESKTOP-KVEQSF2","msg":"Start of node method click"}
+{"level":30,"time":"2026-07-06T16:42:02.889Z","pid":6236,"hostname":"DESKTOP-KVEQSF2","msg":"Strict mode is enabled, find Locator with //*[contains(text(),\"Total\")]/following::*[1] in page."}
+{"level":30,"time":"2026-07-06T16:42:02.998Z","pid":6236,"hostname":"DESKTOP-KVEQSF2","msg":"End of node method click"}
+{"level":30,"time":"2026-07-06T16:42:03.016Z","pid":6236,"hostname":"DESKTOP-KVEQSF2","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2026-07-06T16:42:03.020Z","pid":6236,"hostname":"DESKTOP-KVEQSF2","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2026-07-06T16:42:03.031Z","pid":6236,"hostname":"DESKTOP-KVEQSF2","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2026-07-06T16:42:03.037Z","pid":6236,"hostname":"DESKTOP-KVEQSF2","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2026-07-06T16:42:03.068Z","pid":6236,"hostname":"DESKTOP-KVEQSF2","msg":"Start of node method getText"}
+{"level":30,"time":"2026-07-06T16:42:03.069Z","pid":6236,"hostname":"DESKTOP-KVEQSF2","msg":"Strict mode is enabled, find Locator with xpath=//*[text()=\"Dior J'adore\"]/following::span[@class='cart-price cart-column'][1] in page."}
+{"level":30,"time":"2026-07-06T16:42:03.143Z","pid":6236,"hostname":"DESKTOP-KVEQSF2","msg":"Retrieved text for element xpath=//*[text()=\"Dior J'adore\"]/following::span[@class='cart-price cart-column'][1] containing $89.99"}
+{"level":30,"time":"2026-07-06T16:42:03.143Z","pid":6236,"hostname":"DESKTOP-KVEQSF2","msg":"End of node method getText"}
+{"level":30,"time":"2026-07-06T16:42:03.161Z","pid":6236,"hostname":"DESKTOP-KVEQSF2","msg":"Start of node method getDomProperty"}
+{"level":30,"time":"2026-07-06T16:42:03.162Z","pid":6236,"hostname":"DESKTOP-KVEQSF2","msg":"Strict mode is enabled, find Locator with xpath=//*[text()=\"Dior J'adore\"]/following::input[@class='cart-quantity-input'][1] in page."}
+{"level":30,"time":"2026-07-06T16:42:03.199Z","pid":6236,"hostname":"DESKTOP-KVEQSF2","msg":"Retrieved dom property for element xpath=//*[text()=\"Dior J'adore\"]/following::input[@class='cart-quantity-input'][1] containing 2"}
+{"level":30,"time":"2026-07-06T16:42:03.199Z","pid":6236,"hostname":"DESKTOP-KVEQSF2","msg":"End of node method getDomProperty"}
+{"level":30,"time":"2026-07-06T16:42:03.210Z","pid":6236,"hostname":"DESKTOP-KVEQSF2","msg":"Start of node method getText"}
+{"level":30,"time":"2026-07-06T16:42:03.210Z","pid":6236,"hostname":"DESKTOP-KVEQSF2","msg":"Strict mode is enabled, find Locator with xpath=//*[text()=\"Gucci Bloom Eau de\"]/following::span[@class='cart-price cart-column'][1] in page."}
+{"level":30,"time":"2026-07-06T16:42:03.228Z","pid":6236,"hostname":"DESKTOP-KVEQSF2","msg":"Retrieved text for element xpath=//*[text()=\"Gucci Bloom Eau de\"]/following::span[@class='cart-price cart-column'][1] containing $79.99"}
+{"level":30,"time":"2026-07-06T16:42:03.228Z","pid":6236,"hostname":"DESKTOP-KVEQSF2","msg":"End of node method getText"}
+{"level":30,"time":"2026-07-06T16:42:03.238Z","pid":6236,"hostname":"DESKTOP-KVEQSF2","msg":"Start of node method getDomProperty"}
+{"level":30,"time":"2026-07-06T16:42:03.239Z","pid":6236,"hostname":"DESKTOP-KVEQSF2","msg":"Strict mode is enabled, find Locator with xpath=//*[text()=\"Gucci Bloom Eau de\"]/following::input[@class='cart-quantity-input'][1] in page."}
+{"level":30,"time":"2026-07-06T16:42:03.276Z","pid":6236,"hostname":"DESKTOP-KVEQSF2","msg":"Retrieved dom property for element xpath=//*[text()=\"Gucci Bloom Eau de\"]/following::input[@class='cart-quantity-input'][1] containing 3"}
+{"level":30,"time":"2026-07-06T16:42:03.276Z","pid":6236,"hostname":"DESKTOP-KVEQSF2","msg":"End of node method getDomProperty"}
+{"level":30,"time":"2026-07-06T16:42:03.290Z","pid":6236,"hostname":"DESKTOP-KVEQSF2","msg":"Start of node method getText"}
+{"level":30,"time":"2026-07-06T16:42:03.290Z","pid":6236,"hostname":"DESKTOP-KVEQSF2","msg":"Strict mode is enabled, find Locator with xpath=//span[@class='cart-total-price'] in page."}
+{"level":30,"time":"2026-07-06T16:42:03.337Z","pid":6236,"hostname":"DESKTOP-KVEQSF2","msg":"Retrieved text for element xpath=//span[@class='cart-total-price'] containing $419.95"}
+{"level":30,"time":"2026-07-06T16:42:03.337Z","pid":6236,"hostname":"DESKTOP-KVEQSF2","msg":"End of node method getText"}
+{"level":30,"time":"2026-07-06T16:42:03.350Z","pid":6236,"hostname":"DESKTOP-KVEQSF2","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2026-07-06T16:42:03.354Z","pid":6236,"hostname":"DESKTOP-KVEQSF2","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2026-07-06T16:42:03.386Z","pid":6236,"hostname":"DESKTOP-KVEQSF2","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2026-07-06T16:42:03.390Z","pid":6236,"hostname":"DESKTOP-KVEQSF2","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2026-07-06T16:42:03.395Z","pid":6236,"hostname":"DESKTOP-KVEQSF2","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2026-07-06T16:42:03.398Z","pid":6236,"hostname":"DESKTOP-KVEQSF2","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2026-07-06T16:42:03.403Z","pid":6236,"hostname":"DESKTOP-KVEQSF2","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2026-07-06T16:42:03.408Z","pid":6236,"hostname":"DESKTOP-KVEQSF2","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2026-07-06T16:42:03.415Z","pid":6236,"hostname":"DESKTOP-KVEQSF2","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2026-07-06T16:42:03.422Z","pid":6236,"hostname":"DESKTOP-KVEQSF2","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2026-07-06T16:42:03.433Z","pid":6236,"hostname":"DESKTOP-KVEQSF2","msg":"Changed active context"}
+{"level":30,"time":"2026-07-06T16:42:03.433Z","pid":6236,"hostname":"DESKTOP-KVEQSF2","msg":"Changing current active page: page=39eda19b-c476-46eb-8ede-1cee97043bd0"}
+{"level":30,"time":"2026-07-06T16:42:03.433Z","pid":6236,"hostname":"DESKTOP-KVEQSF2","msg":"Changed active page"}
+{"level":30,"time":"2026-07-06T16:42:03.455Z","pid":6236,"hostname":"DESKTOP-KVEQSF2","msg":"Start of node method closeContext"}
+{"level":30,"time":"2026-07-06T16:42:03.543Z","pid":6236,"hostname":"DESKTOP-KVEQSF2","msg":"Removed page=874b0561-3d6a-4cec-b338-61fce812966d from context=3bd53704-92f6-4670-ae28-ff743e7d1044 page stack"}
+{"level":30,"time":"2026-07-06T16:42:03.645Z","pid":6236,"hostname":"DESKTOP-KVEQSF2","msg":"End of node method closeContext"}
+{"level":30,"time":"2026-07-06T16:42:04.145Z","pid":6236,"hostname":"DESKTOP-KVEQSF2","msg":"Start of node method closeAllBrowsers"}
+{"level":30,"time":"2026-07-06T16:42:04.647Z","pid":6236,"hostname":"DESKTOP-KVEQSF2","msg":"End of node method closeAllBrowsers"}
